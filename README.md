@@ -25,7 +25,7 @@
 
 * 🛒 **[Graph Commerce](https://github.com/omniafathy1/graph-commerce)** – A full-stack e-commerce application built with Next.js 16 (App Router, Cache Components, Server Actions), TypeScript, Neo4j/CognoDB, TanStack Query, Zustand, Tailwind CSS, secure JWT sessions, rate limiting, and automated E2E testing with Playwright.
 * 💬 **[Mini Social App](https://github.com/omniafathy1/mini-social-app)** – A full-stack social networking platform built with React, Node.js, Express, Socket.IO, Neo4j, and Cloudinary, featuring real-time feeds, chat rooms, notifications, and secure cookie-based auth with rotating refresh tokens.
-* 🎓 **Nexus-Flow** – ITI graduation project featuring a Kanban board task management system (`useTaskDetail`), AI-powered dashboard summaries (`useAiSummary`), and a robust Zustand global UI state architecture.
+* 🎓 **[Nexus-Flow](https://github.com/Nexus-Flow-proj/app-frontend)** – ITI graduation project featuring a Kanban board task management system (`useTaskDetail`), AI-powered dashboard summaries (`useAiSummary`), and a robust Zustand global UI state architecture.
 
 ---
 
